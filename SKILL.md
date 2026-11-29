@@ -3,7 +3,9 @@ name: 0xtask
 description: "General workflow for everyday non-software tasks: research, fact-checking, analysis, planning, organizing, and polished writing. Use for quick requests or deeper evidence-led work."
 ---
 
-# 0xtask
+# 0xTASK
+
+The displayed brand is 0xTASK. Keep the lowercase skill identifier and invocation below for Agent Skills compatibility.
 
 Use this skill for everyday work that benefits from a clear result: research, checking claims or material, analysis, planning, organizing, and writing. Do not use it as a software-development harness; route engineering work to the applicable engineering skill without copying 0xSDLC phases or rules.
 

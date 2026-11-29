@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install the 0xtask skill for Codex, Claude Code, and shared Agent Skills."""
+"""Install the 0xTASK skill for Codex, Claude Code, and shared Agent Skills."""
 
 import argparse
 import os
@@ -7,6 +7,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+# Keep this protocol identifier lowercase to match SKILL.md and the skill directory.
 SKILL_NAME = "0xtask"
 SOURCE = Path(__file__).resolve().parent / "SKILL.md"
 
@@ -61,7 +62,7 @@ def install(source: Path, targets: list[tuple[str, Path]], upgrade: bool) -> int
 
         temporary = None
         try:
-            with tempfile.NamedTemporaryFile(dir=destination, prefix=".0xtask-", suffix=".tmp", delete=False) as staged:
+            with tempfile.NamedTemporaryFile(dir=destination, prefix=".0xTASK-", suffix=".tmp", delete=False) as staged:
                 temporary = Path(staged.name)
                 staged.write(content)
             os.replace(temporary, skill_file)
@@ -75,7 +76,7 @@ def install(source: Path, targets: list[tuple[str, Path]], upgrade: bool) -> int
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Install 0xtask for the current user without replacing divergent copies by default."
+        description="Install 0xTASK for the current user without replacing divergent copies by default."
     )
     parser.add_argument("--codex-skills-dir", type=Path, default=default_codex_dir())
     parser.add_argument("--claude-skills-dir", type=Path, default=default_claude_dir())
